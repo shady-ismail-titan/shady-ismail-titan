@@ -3,6 +3,10 @@
 **Founder & Managing Partner, [TITAN Capital Forensics LLC](https://github.com/titan-capital-forensics)**  
 Principal Systems & Cryptographic Verification Architect · Albuquerque, New Mexico, USA
 
+[![OpenSSF Best Practices (mcp-gate)](https://www.bestpractices.dev/projects/17188/badge)](https://www.bestpractices.dev/en/projects/17188)
+[![OpenSSF Best Practices (cli)](https://www.bestpractices.dev/projects/17353/badge)](https://www.bestpractices.dev/en/projects/17353)
+[![OpenSSF Best Practices (scitt-time-anchor)](https://www.bestpractices.dev/projects/17201/badge)](https://www.bestpractices.dev/en/projects/17201)
+
 ---
 
 ### Engineering Focus
